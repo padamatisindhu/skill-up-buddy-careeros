@@ -1,0 +1,6 @@
+{
+  "name": "Skill-Up Buddy — AI Career Companion",
+  "description": "AI-powered CareerOS for university students featuring personalized career discovery, 6-month roadmaps, skill development tracks, practical project recommendations, and an intelligent Gemini career assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
